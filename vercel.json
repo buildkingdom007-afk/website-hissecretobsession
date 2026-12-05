@@ -1,0 +1,49 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/order",
+      "destination": "https://hissecretobsession.com/hero-instinct/?&shield=1e98eex498s2m5faodz8ffrs24&tid=websiteVRCL",
+      "permanent": false
+    },
+    {
+      "source": "/order/",
+      "destination": "https://hissecretobsession.com/hero-instinct/?&shield=1e98eex498s2m5faodz8ffrs24&tid=websiteVRCL",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/order/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
